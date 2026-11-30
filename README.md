@@ -7,7 +7,7 @@ I'm a developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I b
 - I enjoy **leading projects and working with clients** to understand what they actually need, and writing the documentation that keeps the team and client aligned
 - Outside of work I coach U16 girls' volleyball and volunteer with Make-A-Wish
 
-**Portfolio:** [ellenlewis.netlify.app](https://ellenlewis.netlify.app) · **LinkedIn:** [ellen-lewis](https://www.linkedin.com/in/ellen-lewis/)
+**Portfolio:** [ellenlewis.netlify.app](https://ellenlewis.dev) · **LinkedIn:** [ellen-lewis](https://www.linkedin.com/in/ellen-lewis/)
 
 ---
 
