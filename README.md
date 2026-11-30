@@ -28,4 +28,4 @@ I'm a developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I b
 
 #### A note on what's here
 
-Most of my professional work lives in private client repositories, so it doesn't show up on this profile. You can read about some of it on my [portfolio](https://ellenlewis.netlify.app). What's public here are personal projects, including the portfolio site itself.
+Most of my professional work lives in private client repositories, so it doesn't show up on this profile. You can read about some of it on my [portfolio](https://ellenlewis.dev). What's public here are personal projects, including the portfolio site itself.
