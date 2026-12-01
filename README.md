@@ -2,10 +2,10 @@
 
 I'm a full-stack developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I build custom software solutions and integrations for clients, from planning requirements through to launch, and I'm growing my focus on **authentication and security**.
 
-- **Auth & security:** rebuilt a 20,000+ member registry with one shared login across three platforms, required 2FA, and permissions scoped by role, region and school; built an OAuth 2.0 server (OpenIddict, PKCE) for a client's AI integrations
-- **Payments & reliability:** Stripe payments with refunds and reconciliation; load tested a registration platform for 10,000 users at once and fixed a race condition before launch
 - My day to day work is in **.NET / C# and SQL** on the back end, with **React, Next.js or Vue** on the front end
 - Lately I've been building **AI features into real products**: MCP servers and LLM-assisted workflows with human review built in
+- **Auth & security:** rebuilt a 20,000+ member registry with one shared login across three platforms, required 2FA, and permissions scoped by role, region and school; built an OAuth 2.0 server (OpenIddict, PKCE) for a client's AI integrations
+- **Payments & reliability:** Stripe payments with refunds and reconciliation; load tested a registration platform for 10,000 users at once and fixed a race condition before launch
 - I enjoy **leading projects and working with clients** to understand what they actually need, and writing the documentation that keeps the team and client aligned
 - Outside of work I coach U16 girls' volleyball and volunteer with Make-A-Wish
 
