@@ -3,9 +3,9 @@
 I'm a full-stack developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I build custom software and integrations for clients, from planning requirements through to launch.
 
 - My day to day work is in **.NET / C# and SQL** on the back end, with **React, Next.js or Vue** on the front end
-- Lately I've been building a lot of **authentication and security** (2FA, OAuth 2.0, scoped permissions), applications involving **payments** with Stripe, and **AI features in real products** like MCP servers and LLM-assisted workflows
+- Lately I've been building a lot of **authentication and security** features (2FA, OAuth 2.0, scoped permissions), **payment** flows with Stripe, and **AI features** in real products like MCP servers and LLM-assisted workflows
 - I enjoy **leading projects and working with clients** to understand what they actually need, and writing the documentation that keeps everyone aligned
-- Outside of work I coach U16 girls' volleyball and volunteer with Make-A-Wish
+- Outside of work I coach U16 girls' volleyball, play in an adult volleyball league, sing and play piano, and volunteer with Make-A-Wish
 
 **Portfolio:** [ellenlewis.dev](https://ellenlewis.dev) · **LinkedIn:** [ellen-lewis](https://www.linkedin.com/in/ellen-lewis/)
 
