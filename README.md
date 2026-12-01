@@ -1,9 +1,11 @@
 ### Hi, I'm Ellen
 
-I'm a developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I build custom software solutions and integrations for clients, from planning requirements through to launch.
+I'm a full-stack developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I build custom software solutions and integrations for clients, from planning requirements through to launch, and I'm growing my focus on **authentication and security**.
 
-- My day to day work is in **.NET / C# and SQL** on the back end, with any of the following **React, Next.js and Vue** on the front end
-- Lately I've been building **AI features into real products**: MCP servers and LLM-assisted workflows
+- **Auth & security:** rebuilt a 20,000+ member registry with one shared login across three platforms, required 2FA, and permissions scoped by role, region and school; built an OAuth 2.0 server (OpenIddict, PKCE) for a client's AI integrations
+- **Payments & reliability:** Stripe payments with refunds and reconciliation; load tested a registration platform for 10,000 users at once and fixed a race condition before launch
+- My day to day work is in **.NET / C# and SQL** on the back end, with **React, Next.js or Vue** on the front end
+- Lately I've been building **AI features into real products**: MCP servers and LLM-assisted workflows with human review built in
 - I enjoy **leading projects and working with clients** to understand what they actually need, and writing the documentation that keeps the team and client aligned
 - Outside of work I coach U16 girls' volleyball and volunteer with Make-A-Wish
 
@@ -25,6 +27,7 @@ I'm a developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I b
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![OAuth](https://img.shields.io/badge/OAuth%202.0-000000?style=flat-square&logo=auth0&logoColor=white)
 
 #### A note on what's here
 
