@@ -5,7 +5,7 @@ I'm a full-stack developer at [ImmediaC](https://immediac.com) in Halifax, Nova 
 - My day to day work is in **.NET / C# and SQL** on the back end, with **React, Next.js or Vue** on the front end
 - Lately I've been building a lot of **AI features** into applications like MCP servers and LLM-assisted workflows
 - I really enjoy **leading projects and working with clients**. The communuication and planning aspect has become one of the most important steps in my workflow when building a new project/feature.
-- Outside of work I coach a U16 girls' volleyball team, play in a volleyball league myself, sing and play piano, and volunteer with Make-A-Wish
+- Outside of work, I coach a U16 girls' volleyball team, play in a volleyball league myself, sing and play piano, and volunteer with Make-A-Wish
 
 **Portfolio:** [ellenlewis.dev](https://ellenlewis.dev) · **LinkedIn:** [ellen-lewis](https://www.linkedin.com/in/ellen-lewis/)
 
