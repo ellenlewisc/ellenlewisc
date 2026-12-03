@@ -1,6 +1,6 @@
 ### Hi, I'm Ellen
 
-I'm a full-stack developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I build custom software solutions and integrations for clients.
+I'm a full-stack developer at [ImmediaC](https://immediac.com) in Halifax, Nova Scotia! I build custom software solutions and integrations for businesses.
 
 - My day to day work is in **.NET / C# and SQL** on the back end, with **React, Next.js or Vue** on the front end
 - Lately I've been building a lot of **AI features** into applications like MCP servers and LLM-assisted workflows
